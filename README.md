@@ -27,7 +27,7 @@ The dashboard includes the following visualizations:
 
 ## Dashboard Preview
 
-![Inventory Management Dashboard](Images/inventory-management-dashboard.png)
+![Inventory Management Dashboard](Inventory_Management_Dashboard.png.png)
 
 ## Project Objective
 The objective of this project is to analyze inventory performance, identify potential dead stock, understand stock availability, and present useful insights to support inventory management decisions.
